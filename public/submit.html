@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Submit Complaint</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="/">Home</a>
+  <a href="/submit">Submit</a>
+  <a href="/track">Track</a>
+</nav>
+
+<h2>📝 Submit Complaint</h2>
+
+<div class="container">
+<form id="form">
+
+<input type="text" id="name" placeholder="Name" required>
+<input type="email" id="email" placeholder="Email" required>
+
+<select id="category">
+  <option value="auto">Auto Detect</option>
+  <option>Water Supply</option>
+  <option>Electricity</option>
+  <option>Roads</option>
+  <option>Sanitation</option>
+  <option>Public Safety</option>
+</select>
+
+<textarea id="desc" placeholder="Describe your issue"></textarea>
+
+<button type="submit">Submit Complaint</button>
+
+</form>
+
+<p id="result"></p>
+</div>
+
+<script src="/js/submit.js"></script>
+
+</body>
+</html>

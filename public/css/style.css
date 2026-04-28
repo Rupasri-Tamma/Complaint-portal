@@ -1,0 +1,97 @@
+/* 🌈 Modern Government Style UI */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6fb;
+}
+
+/* Navbar */
+nav {
+  background: #0a2240;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f0b429;
+}
+
+/* Header */
+h1, h2 {
+  text-align: center;
+  color: #0a2240;
+}
+
+/* Container */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Form */
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 100px;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  background: #1a56a8;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2b7de9;
+}
+
+/* Result box */
+#result, #output {
+  margin-top: 20px;
+  background: #e6f7f1;
+  padding: 10px;
+  border-left: 5px solid #0d7a4e;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Admin list */
+pre {
+  background: #000;
+  color: #0f0;
+  padding: 10px;
+  overflow-x: auto;
+}

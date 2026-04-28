@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Grievance Portal</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="/">Home</a>
+  <a href="/submit">Submit</a>
+  <a href="/track">Track</a>
+  <a href="/admin">Admin</a>
+</nav>
+
+<h1>🇮🇳 Smart Grievance Portal</h1>
+
+<div class="container">
+  <p>Submit complaints easily and track their status.</p>
+
+  <button onclick="loadStats()">📊 Load Stats</button>
+  <p id="stats"></p>
+</div>
+
+<script>
+function loadStats(){
+  fetch('/api/stats')
+    .then(res=>res.json())
+    .then(data=>{
+      document.getElementById('stats').innerText =
+        "Total complaints: " + data.total;
+    });
+}
+</script>
+
+</body>
+</html>
